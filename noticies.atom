@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Exercici de Sindicació de Continguts: Cotxes</title>
+  <link href="https://www.motornews.com"/>
+  <updated>2024-11-15T12:00:00Z</updated>
+  <author><name>Jaime Caldentey</name></author>
+  <id>https://www.motornews.com/noticies</id>
+  <entry>
+    <title>Ferrari presenta el seu nou model híbrid, el SF-2024</title>
+    <link href="https://www.motornews.com/ferrari-sf-2024-hibrid"/>
+    <id>https://www.motornews.com/ferrari-sf-2024-hibrid</id>
+    <updated>2024-11-14T10:00:00Z</updated>
+    <summary>Ferrari presenta el seu nou model híbrid SF-2024.</summary>
+  </entry>
+</feed>

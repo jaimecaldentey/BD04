@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cifp xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="cifp.xsd">
+    <alumne id="2">
+        <nom>Marta</nom>
+        <llinatges>Sastre Pons</llinatges>
+        <data_matricula>2024-09-05</data_matricula>
+        <curs>ASIX</curs>
+    </alumne>
+</cifp>

@@ -1,0 +1,29 @@
+{
+  "cifp": {
+    "alumne": [
+      {
+        "id": 1,
+        "nom": "Jaime",
+        "llinatges": "Caldentey",
+        "data_matricula": "2024-09-01",
+        "curs": "DAW"
+      }
+    ],
+    "professor": [
+      {
+        "id": 100,
+        "nom": "Andreu",
+        "llinatges": "Vila",
+        "data_incorporació": "2020-01-15",
+        "departament": "Informàtica",
+        "assignatura": [
+          {
+            "id_assignatura": 10,
+            "nom_assignatura": "Llenguatges de Marques",
+            "cicle": "DAW"
+          }
+        ]
+      }
+    ]
+  }
+}

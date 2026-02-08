@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+  <channel>
+    <title>Exercici de Sindicació de Continguts: Cotxes</title>
+    <link>https://www.motornews.com</link>
+    <description>ÚLTIMES NOTÍCIES SOBRE EL MÓN DEL MOTOR</description>
+    <item>
+      <title>Ferrari presenta el seu nou model híbrid, el SF-2024</title>
+      <link>https://www.motornews.com/ferrari-sf-2024-hibrid</link>
+      <description>Ferrari ha anunciat el llançament del seu nou model híbrid amb motor V8 de 800 CV.</description>
+      <pubDate>Thu, 14 Nov 2024 10:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Volkswagen anuncia una inversió de 10.000 milions en vehicles elèctrics</title>
+      <link>https://www.motornews.com/volkswagen-investment-electric-cars</link>
+      <description>La companyia Volkswagen aposta fort pels vehicles elèctrics amb tres nous models per al 2025.</description>
+      <pubDate>Tue, 12 Nov 2024 15:30:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
